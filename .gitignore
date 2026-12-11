@@ -1,0 +1,21 @@
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Research paper and datasets
+*.docx
+*.csv
